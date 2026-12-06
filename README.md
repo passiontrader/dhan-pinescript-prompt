@@ -155,7 +155,7 @@ This repository provides an automation workflow and prompt template for educatio
 
 <div align="center">
 
-Built for Indian retail algo traders by **[passiontrader](https://github.com/passiontrader)** (`Shivam_Mandrai`)  
+Built for Indian retail algo traders by **[passiontrader](https://github.com/passiontrader)** (`Passion Trader`)  
 ⭐ **Star this repo** if it saves you hours of Pine Script debugging!
 
 </div>
