@@ -10,7 +10,7 @@
 [![Workflow](https://img.shields.io/badge/Prompt-main__prompt.md-8E24AA?style=for-the-badge&logo=markdown&logoColor=white)](./main_prompt.md)
 
 <p align="center">
-  <strong>Zero manual webhook plumbing.</strong> Keep your chart logic untouched—let AI wire your Pine Script v5/v6 strategy directly to <code>Shivam_Mandrai/Dhan_lib/1</code> with battle-tested live-trading safeguards.
+  <strong>Zero manual webhook plumbing.</strong> Keep your chart logic untouched—let AI wire your Pine Script v5/v6 strategy directly to Dhan webhooks with battle-tested live-trading safeguards.
 </p>
 
 [🚀 Open Main Prompt](./main_prompt.md) • [⚙️ Workflow](#-how-the-workflow-works) • [📋 Requirements](#-requirements--prerequisites) • [🔔 Alert Setup](#-step-by-step-quick-start)
@@ -34,7 +34,7 @@ The algo runs on the **spot index chart** and never trades the index itself. Eve
 ```mermaid
 flowchart LR
     A[📈 Index Strategy<br/>Pine v5 / v6] --> B[🤖 AI + main_prompt.md]
-    B --> C[⚡ Pine v6 Dhan Algo<br/>+ Dhan_lib/1]
+    B --> C[⚡ Pine v6 Dhan Algo<br/>+ Self-Contained Helpers]
     C --> D{Signal Fired}
     D -->|Long| E[🟢 BUY CE<br/>Lock SELL CE Strike]
     D -->|Short| F[🟢 BUY PE<br/>Lock SELL PE Strike]
@@ -65,11 +65,7 @@ Before running the workflow, make sure you have:
 
 1. **TradingView Account (Essential / Plus / Premium)** — Required for **Webhook URL** support in alerts.
 2. **Active Dhan Account** — With TradingView Webhook enabled and your **Secret Key** handy.
-3. **Published Pine Library** — Automatically imported by the generated code:
-   ```pine
-   import Shivam_Mandrai/Dhan_lib/1 as dhan
-   ```
-   Supported functions: `buy_CE_option`, `sell_CE_option`, `buy_PE_option`, `sell_PE_option`.
+3. **Zero External Dependencies** — Self-contained Dhan webhook helper functions are embedded directly into the generated code (`buy_CE_option`, `sell_CE_option`, `buy_PE_option`, `sell_PE_option`).
 4. **Any Capable AI Assistant** — ChatGPT, Claude, or Gemini to execute [`main_prompt.md`](./main_prompt.md).
 5. **A TradingView Strategy Script** — Standard Pine v5 or v6 `strategy(...)` code.
 
