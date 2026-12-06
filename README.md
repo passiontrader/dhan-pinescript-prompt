@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Dhan Pine Script v6 Algo Converter Prompt
+# ⚡ Dhan Pine Script Algo Converter Prompt
 
 ### Turn Any TradingView Index Strategy into a Production-Ready Dhan Intraday Option-Buying Algo in Seconds
 
